@@ -1,0 +1,7 @@
+*.json
+.env*
+*.key
+*.pem
+*.log
+*.pub
+*.tar
