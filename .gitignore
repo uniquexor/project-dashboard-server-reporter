@@ -1,4 +1,5 @@
 *.json
+!/composer.json
 .env*
 *.key
 *.pem

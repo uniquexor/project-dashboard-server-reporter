@@ -1,0 +1,11 @@
+{
+    "name": "uniquexor/project-dashboard-server-reporter",
+    "description": "Standalone PHP CLI server inventory reporter for Project Dashboard",
+    "type": "library",
+    "require": {
+        "php": ">=8.1"
+    },
+    "suggest": {
+        "ext-curl": "Required on the server submitting inventory reports over HTTPS"
+    }
+}

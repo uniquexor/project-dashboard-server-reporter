@@ -335,7 +335,7 @@ final class ServerReporter {
         $packages = $this->packages( $securityCount, $levels );
         return [
             'server_version' => 1, 'os' => $os, 'kernel' => php_uname( 'r' ), 'arch' => php_uname( 'm' ),
-            'component' => [ 'version' => '1.0.0', 'protocol' => 2, 'capabilities' => [ 'inventory', 'security.levels' ] ],
+            'component' => [ 'version' => '1.0.1', 'protocol' => 2, 'capabilities' => [ 'inventory', 'security.levels' ] ],
             'runtimes' => array_values( $this->runtimes ), 'packages' => $packages,
             ... ( $securityCount === null ? [] : [ 'security_upgrades' => $securityCount ] ),
             ... ( $levels ? [ 'security_levels' => (object) $levels ] : [] ),

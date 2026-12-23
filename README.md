@@ -13,4 +13,4 @@ php bin/server-reporter.php auto /etc/dashboard-inventory.json /var/lib/dashboar
 
 Preview prints local inventory. Test validates a report without storing it. Send submits it immediately. Auto uses the service account's private writable directory to check for changes and avoid redundant submissions. Use a single scheduler per server.
 
-For releases, tag the exact script version advertised by the reporter. Publish the reviewed commit through the signed updater catalog and refresh the dashboard's bundled installer script from the same Git revision.
+For releases, tag the exact script version advertised by the reporter. Publish the reviewed commit through the signed updater catalog. In the dashboard, run `composer update uniquexor/project-dashboard-server-reporter` and commit the lock file. The wizard and manual download use the installed package directly.
